@@ -1,6 +1,5 @@
 # Welcome to the **AliDatatableBundle** wiki!
-
-
+<br>
   The Datatable bundle for symfony2 allow for easily integration of the jQuery Datatable plugin with the doctrine2 entities. This bundle provides a way to make a projection of a doctrine2 entity to a powerful jquery datagrid.
 
 ### [Getting started](https://github.com/AliHichem/AliDatatableBundle/wiki/Getting-Started)
@@ -9,4 +8,4 @@
 ### [Rendering inside Twig](https://github.com/AliHichem/AliDatatableBundle/wiki/Rendering-inside-Twig)
 ### [Advenced use of datatable](https://github.com/AliHichem/AliDatatableBundle/wiki/Advenced-use-of-datatable)
 ### [Custom renderer](https://github.com/AliHichem/AliDatatableBundle/wiki/_new?wiki[name]=Custom%20renderer)
-### Translation
+### [Translation](https://github.com/AliHichem/AliDatatableBundle/wiki/Translation)
