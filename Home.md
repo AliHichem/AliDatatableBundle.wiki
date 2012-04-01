@@ -7,6 +7,6 @@
 ### [Installation](https://github.com/AliHichem/AliDatatableBundle/wiki/Installation)
 ### [How to use](https://github.com/AliHichem/AliDatatableBundle/wiki/How-to-use)
 ### [Rendering inside Twig](https://github.com/AliHichem/AliDatatableBundle/wiki/Rendering-inside-Twig)
-### Advenced use of datatable
+### [Advenced use of datatable](https://github.com/AliHichem/AliDatatableBundle/wiki/Advenced-use-of-datatable)
 ### Custom renderer
 ### Translation
