@@ -5,6 +5,7 @@
 ### [Getting started](https://github.com/AliHichem/AliDatatableBundle/wiki/Getting-Started)
 ### [Installation](https://github.com/AliHichem/AliDatatableBundle/wiki/Installation)
 ### [How to use](https://github.com/AliHichem/AliDatatableBundle/wiki/How-to-use)
+### API
 ### [Rendering inside Twig](https://github.com/AliHichem/AliDatatableBundle/wiki/Rendering-inside-Twig)
 ### [Advenced use of datatable](https://github.com/AliHichem/AliDatatableBundle/wiki/Advenced-use-of-datatable)
 ### [Custom renderer](https://github.com/AliHichem/AliDatatableBundle/wiki/Custom-renderer)
