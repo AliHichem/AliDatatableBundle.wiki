@@ -7,7 +7,7 @@
 ### [How to use](https://github.com/AliHichem/AliDatatableBundle/wiki/How-to-use)
 ### [Rendering inside Twig](https://github.com/AliHichem/AliDatatableBundle/wiki/Rendering-inside-Twig)
 ### [Advenced use of datatable](https://github.com/AliHichem/AliDatatableBundle/wiki/Advenced-use-of-datatable)
-### Use of search filters
+### [Use of search filters](https://github.com/AliHichem/AliDatatableBundle/wiki/Use-of-search-filters)
 ### API
 ### [Custom renderer](https://github.com/AliHichem/AliDatatableBundle/wiki/Custom-renderer)
 ### [Translation](https://github.com/AliHichem/AliDatatableBundle/wiki/Translation)
