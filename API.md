@@ -2,8 +2,6 @@
 <br/>
 ### Service container:
 
-<br/>
-
     addJoin($join_field, $alias, $type = Join::INNER_JOIN, $cond = '')
     execute($hydration_mode = Query::HYDRATE_ARRAY)
     getEntityName()
