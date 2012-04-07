@@ -4,7 +4,7 @@ This is a classic config before using the doctrine query builder:
 
     private function _datatable()
     {
-        return $this->get('datatable')
+        $datatable = $this->get('datatable')
                     ->setEntity("XXXBundle:Entity", "e")
                     ->setFields(
                             array(
@@ -16,6 +16,12 @@ This is a classic config before using the doctrine query builder:
                         array('column1' => '1' )
                     )
                     ->setOrder("e.created", "desc");
+ 
+         $qb = $datatable->getQueryBuilder()->getDoctrineQueryBuilder(); 
+         // This is the doctrine query builder object , you can 
+         // retrieve it and include your own change 
+
+         return $datatable;
     }
 
 This is a config that uses a doctrine query object a query builder :
