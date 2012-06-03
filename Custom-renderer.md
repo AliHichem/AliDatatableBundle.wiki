@@ -1,3 +1,39 @@
+**Twig renderers**
+
+To set your own column structure, you can use a custom twig renderer as below: In this example you can find how to set the use of the default twig renderer for action fields which you can override as your own needs.
+
+    /**
+     * set datatable configs
+     * 
+     * @return \Ali\DatatableBundle\Util\Datatable
+     */
+    private function _datatable()
+    {
+        $datatable = $this->get('datatable');
+        return $datatable->setEntity("XXXMyBundle:Entity", "x")
+                        ->setFields(
+                                array(
+                                    "label of field1" => 'x.field1',
+                                    "label of field2" => 'x.field2',
+                                    "_identifier_" => 'x.id')
+                        )
+                        ->setRenderers(
+                                array(
+                                    2 => array(
+                                        'view' => 'AliDatatableBundle:Renderers:_actions.html.twig',
+                                        'params' => array(
+                                                'edit_route'    => 'route_edit',
+                                                'delete_route'  => 'route_delete',
+                                                'delete_form_prototype'   => $datatable->getPrototype('delete_form')
+                                            ),
+                                    ),
+                                )
+                        )
+                        ->setHasAction(true);
+    }
+
+**PHP Closures**
+
 Assuming the example above, you can set your custom fields renderer using [PHP Closures](http://php.net/manual/en/class.closure.php).
 
     /**
