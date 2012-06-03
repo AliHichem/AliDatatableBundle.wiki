@@ -1,5 +1,4 @@
-
-**Twig renderers**
+<br/>**Twig renderers**
 
 To set your own column structure, you can use a custom twig renderer as below: In this example you can find how to set the use of the default twig renderer for action fields which you can override as your own needs.
 
