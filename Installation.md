@@ -4,7 +4,7 @@ Add datatable bundle in your composer.json as below:
 
     "require": {
         ...
-        "ali/datatable": ">=v1.3.2"
+        "ali/datatable": "dev-master"
     }
 
 Update/install with this command:
@@ -41,11 +41,6 @@ add the namespace to the autoloader
         ...
         'Ali'              => __DIR__.'/../vendor/bundles',
     ));
-
-include the service file to your config.yml
-
-    imports:
-    - { resource: "@AliDatatableBundle/Resources/config/services.yml" }
 
 generate the assets symlinks
 
