@@ -13,5 +13,5 @@
             'js' : {
                 'sAjaxSource' : path('RouteForYour_grid_action')
             }
-        }) | raw
+        })
     }}
