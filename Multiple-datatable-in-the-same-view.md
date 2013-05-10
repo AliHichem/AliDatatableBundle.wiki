@@ -1,5 +1,5 @@
 <br/>
-[Link to Header](#header)
+
 To declare multiple datatables in the same view, you have to set the datatable identifier in you controller with "setDatatableId": Each of your databale config methods ( _datatable() , _datatable_1() .. _datatable_n() ) needs to set the same identifier used in your view:
 <br/><br/>
 **In the controller**
@@ -26,7 +26,7 @@ To declare multiple datatables in the same view, you have to set the datatable i
 <br/>
 **In the view**
 <br/>
-## Header
+
     {{ 
         datatable({ 
             'id' : 'dta-unique-id_1',
